@@ -22,6 +22,9 @@ export default function AboutPage() {
               {paragraph}
             </p>
           ))}
+          <div>-</div>
+          <h2 className="type-subtitle">Currently working at Accenture, where I help improve enterprise digital products used across Singapore's public sector. With a background in Information Systems, frontend engineering and UX design, I'm particularly interested in how technology can make complex experiences simpler and more accessible.</h2>
+          
         </div>
 
         <MediaFrame className="about__portrait" fit="cover">

@@ -10,12 +10,12 @@ export default function Hero() {
 
 				<h1 className="hero__title">
 					<span className="type-subtitle">
-						a <em>&lt;software engineer&gt;</em> turned product designer that builds
+						a product designer that builds intuitive 
 					</span>
-					<span className="type-display">intuitive user experiences</span>
+					<span className="type-display">user experiences</span>
 					<span className="type-subtitle">
 						centred around <strong>data</strong>, <strong>design</strong> and{" "}
-						<strong>accessibility</strong>
+						<strong>accessibility.</strong>
 					</span>
 				</h1>
 			</div>

@@ -5,13 +5,12 @@ import ArrowLink from "./ArrowLink";
 
 const roles = [
 	"Barista",
-	"Software Engineer",
 	"Pianist",
 	"Nature Lover",
 	"Electric Guitarist",
 	"Videographer",
 	"Dancer",
-	"UX Designer",
+	"Artist",
 ];
 
 const tickerRotationMs = 2500;
