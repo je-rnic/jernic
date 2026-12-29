@@ -91,7 +91,7 @@ export const works: readonly Work[] = [
 		},
 		cover: {
 			src: "/images/work/checkmate/hero.png",
-			alt: "CheckMate news article and AI analysis interface",
+			alt: "CheckMate web analysis with the article alongside its summary and fact checks.",
 		},
 	},
 	/* {
@@ -121,6 +121,7 @@ export const works: readonly Work[] = [
 		overview: { src: "/images/work/barbequeue-google-ux-certificate/assets/Hero.png", alt: "BarbeQueue application concept" },
 		cover: { src: "/images/work/barbequeue-google-ux-certificate/assets/Hero.png", alt: "BarbeQueue application concept" },
 	},
+	/* Unpublished. Uncomment this entry to restore the case study and navigation.
 	{
 		slug: "food-for-good",
 		title: "Food for Good",
@@ -137,6 +138,7 @@ export const works: readonly Work[] = [
 		overview: { src: "/images/work/food-for-good/Hero2.png", alt: "Food For Good Hero Image" },
 		cover: { src: "/images/work/food-for-good/Hero.png", alt: "Food For Good Hero Image" },
 	},
+	*/
 ];
 
 /** Slugs shown in "Selected work" on the home page, in this order. */
