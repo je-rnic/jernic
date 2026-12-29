@@ -9,13 +9,11 @@ export default function Hero() {
 				<p className="hero__eyebrow type-eyebrow">hello, I&apos;m Jernic</p>
 
 				<h1 className="hero__title">
-					<span className="type-subtitle">
-						a product designer that builds intuitive 
-					</span>
+					<span className="type-subtitle">a product designer that builds</span>
 					<span className="type-display">user experiences</span>
 					<span className="type-subtitle">
 						centred around <strong>data</strong>, <strong>design</strong> and{" "}
-						<strong>accessibility.</strong>
+						<strong>accessibility</strong>.
 					</span>
 				</h1>
 			</div>

@@ -52,6 +52,25 @@ try {
 	assert.equal(await page.locator("html").getAttribute("data-scroll-orientation"), null);
 	checks.push("reduced-motion ticker and native scroll fallback");
 
+	const selected = page.getByRole("link", { name: "selected works", exact: true });
+	assert.equal(await page.locator("#selected-work-title").innerText(), "Selected Works");
+	assert.ok(
+		await page.evaluate(
+			() => document.querySelector("#work").getBoundingClientRect().top >= innerHeight - 1,
+		),
+	);
+	await selected.focus();
+	await page.keyboard.press("Enter");
+	await page.waitForURL("**/#work");
+	await page.waitForFunction(
+		() => document.querySelector("#work").getBoundingClientRect().top < innerHeight,
+	);
+	assert.deepEqual(
+		await page.locator("#work .work-row").evaluateAll((rows) => rows.map((row) => row.pathname)),
+		["/work/checkmate", "/work/project-c-accenture", "/work/barbequeue-google-ux-certificate"],
+	);
+	checks.push("keyboard navigation to selected works and featured order");
+
 	await page.goto(baseURL + "/all-works", { waitUntil: "networkidle" });
 	assert.equal(await page.locator(".work-row").count(), 4);
 	await page.locator(".work-row").first().click();

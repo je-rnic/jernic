@@ -50,7 +50,7 @@ export const works: readonly Work[] = [
 		slug: "project-c-accenture",
 		title: "project-a*",
 		summary:
-			"Designing for an Enterprise Human Capital Management Platform to improve user experience across recruitment workflows.",
+			"Bringing parallel reference checks into an existing HR platform.",
 		roles: ["Product Analyst | Accenture"],
 		accent: {
 			light: "#59376f",
@@ -68,15 +68,15 @@ export const works: readonly Work[] = [
 		},
 		categoryLabel: "Live",
 		stat: {
-			label: "Product Reach",
-			value: "~2,270 Monthly Active Users",
+			label: "Wider platform estimate",
+			value: "~2,270 monthly users",
 		},
 	},
 	{
 		slug: "checkmate",
 		title: "CheckMate",
 		summary:
-			"Turning complex AI-powered news analysis into an approachable experience. Built for browser, web-extension and messaging platforms. Team emerged 1st for the Dell Cloud Native Experience Award 2025.",
+			"Helping readers assess news articles through a Telegram bot, Chrome extension and web app. Emerged 1st for Dell Cloud Native Experience Award 2025.",
 		roles: ["Product Design Lead", "Frontend Software Engineer"],
 		categoryLabel: "Final Year Group Project",
 		accent: {
@@ -109,7 +109,7 @@ export const works: readonly Work[] = [
 			"barbequeue-google-ux-certificate/barbequeue-google-ux-certificate",
 		title: "BarbeQueue",
 		summary:
-			"A mobile UX case study for simplifying BBQ food ordering.",
+			"A solo mobile prototype for finding BBQ restaurants, building an order and checking out.",
 		roles: ["Solo Designer | Google UX Design Certification"],
 		categoryLabel: "Concept",
 		accent: {
@@ -141,8 +141,7 @@ export const works: readonly Work[] = [
 
 /** Slugs shown in "Selected work" on the home page, in this order. */
 export const featuredSlugs: readonly string[] = [
-	"project-c-accenture",
 	"checkmate",
+	"project-c-accenture",
 	"barbequeue-google-ux-certificate",
-	"food-for-good",
 ];

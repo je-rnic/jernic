@@ -53,7 +53,7 @@ export default async function CaseStudyPage({ params }: Props) {
       {next && (
         <nav className="case-next container" aria-labelledby="case-next-title">
           <h2 id="case-next-title" className="type-eyebrow">
-            Next project
+            Next Project
           </h2>
           <ul className="work-list">
             <WorkRow work={next} marker={yearOf(next)} />

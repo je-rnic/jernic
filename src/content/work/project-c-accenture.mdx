@@ -1,18 +1,18 @@
 {/* Portfolio note: Use generic actors and sample data for all diagrams. Do not publish client screenshots, agency names, system IDs, or internal documents. */}
 
-<Statement label="The challenge">
+<Statement label="The Challenge">
   How do you improve an existing enterprise <strong className="type-display">product</strong> without disrupting the <strong className="type-display">people, data and processes</strong> already relying on it?
 </Statement>
 
 <Section aria-labelledby="overview-title" divider={false}>
   <TextBlock>
     <p className="type-label text-muted">01. Overview</p>
-    <h2 id="overview-title" className="type-title text-block__heading">Improving a live HR platform</h2>
+    <h2 id="overview-title" className="type-title text-block__heading">Bringing Parallel Reference Checks Into an Existing HR Platform</h2>
     <p>At Accenture, I worked on enhancements to an established HR platform in the health and public sector. Every change had to coexist with live records, established workflows and the needs of different user groups.</p>
     <p>This case study focuses on a <strong>parallel reference-check</strong> enhancement, designed to let recruiters initiate reference checks alongside existing screening activities.</p>
     <p>Working with a client-side HR information systems (HRIS) analyst, I helped clarify inherited requirements, align stakeholder expectations and expand test coverage to support delivery.</p>
 
-    <Metric desktopSpaceBefore="7" value="~2,270" label="| platform reach" description="average monthly users" note="Project estimate for the wider platform." layout="row" spaceBefore="7" />
+    <Metric desktopSpaceBefore="7" value="99%" label="| Test Cases Passed" description="Across system integration and user acceptance testing." note="The remaining 1% exposed a system limitation that needed further investigation." layout="row" spaceBefore="7" />
   </TextBlock>
 
   <Column desktopSpaceBefore="none" spaceBefore="7" column={2}>
@@ -27,7 +27,7 @@
 <Section aria-labelledby="context-title">
   <TextBlock>
     <p className="type-label text-muted">02. Context</p>
-    <h2 id="context-title" className="type-title text-block__heading">Bringing reference checks into the workflow</h2>
+    <h2 id="context-title" className="type-title text-block__heading">Bringing Reference Checks Into the Workflow</h2>
     <p>Recruiters contacted candidates' referees manually through email, telephone and other external channels. The proposed enhancement brought the initiation step into the HR platform.</p>
     <p>Once a candidate supplied referee details during their application, a recruiter could review those details and select <strong>“Initiate Parallel Reference Check”</strong>. The platform would send the reference-request emails automatically, reducing manual outreach while other screening activities continued.</p>
   </TextBlock>
@@ -43,7 +43,7 @@
 
   <Stack desktopSpaceBefore="none" gap="5" spaceBefore="7" column="full">
     <WorkflowComparison before={{
-  "title": "before",
+  "title": "Before",
   "stages": [
     {
       "kind": "step",
@@ -59,7 +59,7 @@
     }
   ]
 }} after={{
-  "title": "after",
+  "title": "After",
   "stages": [
     {
       "kind": "step",
@@ -86,7 +86,7 @@
   </Stack>
 
   <Column desktopSpaceBefore="none" className="flow" spaceBefore="7">
-    <h3 className="type-title">The first challenge was the handover</h3>
+    <h3 className="type-title">The First Challenge Was the Handover</h3>
     <p>By the time I took over, the request had been open for seven months. The signed-off design no longer gave us a reliable picture of the current implementation, creating a gap between stakeholder expectations and what was ready.</p>
     <p>Together with the client-side HRIS analyst, I reconstructed the intended behaviour from the available documentation and clarified what still needed to be delivered.</p>
     <Quote>
@@ -107,8 +107,8 @@
 <Section aria-labelledby="process-title" ratio="3:2" reverse>
   <TextBlock>
     <p className="type-label text-muted">03. Process</p>
-    <h2 id="process-title" className="type-title text-block__heading">Creating a clearer path to delivery</h2>
-      <Metric desktopSpaceBefore="7" value="2 months" label="| timeline after handover" note="Following seven months as an open request." layout="row" spaceBefore="7" />
+    <h2 id="process-title" className="type-title text-block__heading">Creating a Clearer Path to Delivery</h2>
+      <Metric desktopSpaceBefore="7" value="2 months" label="| Timeline After Handover" note="Following seven months as an open request." layout="row" spaceBefore="7" />
 
   </TextBlock>
 
@@ -145,7 +145,7 @@
 <Section aria-labelledby="outcomes-title">
   <TextBlock>
     <p className="type-label text-muted">04. Outcomes</p>
-    <h2 id="outcomes-title" className="type-title text-block__heading">99% of test cases passed</h2>
+    <h2 id="outcomes-title" className="type-title text-block__heading">99% of Test Cases Passed</h2>
     <p>Across system integration testing (SIT) and user acceptance testing (UAT), the test suite recorded a 99% pass rate. The remaining 1% exposed a system limitation that required specialist follow-up through a separate investigation.</p>
     <p>Broader coverage helped us surface issues before deployment. The unresolved case also showed why a high pass rate still needed to be read alongside the exceptions.</p>
     <p>Regression testing mattered because the recruitment workflow served <strong>20 stakeholder groups</strong>, with local differences in document generation and assessment stages. We checked both the new reference-check flow and existing paths, including cases ineligible for the enhancement.</p>
@@ -164,14 +164,14 @@
 <Section aria-labelledby="takeaways-title">
   <TextBlock>
     <p className="type-label text-muted">05. Takeaways</p>
-        <h3 className="type-title">What I would validate next</h3>
+        <h3 className="type-title">What I Would Validate Next</h3>
     <p>An acknowledged limitation would be that I was unable to conduct direct research with the platform users. Requirements and pain points came through client stakeholders, so my understanding of the experience relied on reported needs.</p>
     <p>In another iteration, I would like to observe recruiters carrying out reference checks and test the flow with them through open-ended user research studies, focusing on whether they understand when to initiate a check and what happens afterwards.</p>
     <p>I would also use the "time spent initiating checks" and the "need for manual follow-up" as part of my metrics. These qualitative and quantitative measures would help establish whether the enhancement did provide a significant drop in administrative efforts, or if the feature implementation was purely a perceived convenience.</p>
   </TextBlock>
 
   <TextBlock spaceBefore="8" desktopSpaceBefore="8">
-    <h2 id="takeaways-title" className="type-title text-block__heading">Designing for continuity</h2>
+    <h2 id="takeaways-title" className="type-title text-block__heading">Designing for Continuity</h2>
     <p>This work taught me to treat inherited decisions, live data and organisational rules as part of the design problem. An improvement had to make sense within the workflows people already depended on.</p>
     <p>My contribution was to connect the user-facing requirement with the behaviour and testing needed to support it. That meant clarifying an incomplete handover, navigating stakeholder conversations and working closely with the client team under tight capacity constraints.</p>
     <Quote>

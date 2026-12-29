@@ -7,6 +7,9 @@
 	.about__copy > p {
 		line-height: var(--lh-reading);
 	}
+	.about__copy .about__quote {
+		max-width: 100%;
+	}
 	.about__portrait {
 		order: -1;
 		width: 100%;
@@ -221,6 +224,11 @@
 		display: block;
 	}
 
+	.hero__background {
+		margin-top: var(--space-5);
+		max-width: 44ch;
+	}
+
 	.hero__placeholder {
 		position: absolute;
 		inset: 0;
@@ -230,6 +238,7 @@
 	/* --- Bottom bar ---------------------------------------------------- */
 	.landing__bar {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: baseline;
 		justify-content: space-between;
 		gap: var(--space-4);

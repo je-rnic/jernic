@@ -14,7 +14,7 @@ const pages = [
 	"/all-works",
 	"/work/checkmate",
 	"/work/project-c-accenture",
-	"/work/project-m-accenture",
+	"/work/food-for-good",
 	"/work/barbequeue-google-ux-certificate",
 ];
 const selectedPages = process.env.VISUAL_ROUTES?.split(",");
@@ -42,7 +42,7 @@ try {
 			const page = await context.newPage();
 			const errors = [];
 			page.on("pageerror", (error) => errors.push(String(error)));
-			for (const route of pages) {
+			for (const route of selectedPages ?? pages) {
 				const name = `${route === "/" ? "home" : route.slice(1).replaceAll("/", "-")}-${width}-${theme}`;
 				const response = await page.goto(baseURL + route, { waitUntil: "networkidle" });
 				assert.equal(response.status(), 200, route);
@@ -65,9 +65,6 @@ try {
 					document.querySelectorAll("video").forEach((video) => video.pause());
 					window.scrollTo(0, 0);
 				});
-				// Retain the baseline's cache warm-up order for responsive images,
-				// including when only a subset of routes is being compared.
-				if (selectedPages && !selectedPages.includes(route)) continue;
 				const data = await page.evaluate(() => ({
 					height: document.documentElement.scrollHeight,
 					overflow: document.documentElement.scrollWidth > innerWidth,

@@ -10,7 +10,7 @@ export default function SelectedWork() {
 		<section id="work" className="selected-work" aria-labelledby="selected-work-title">
 			<div className="selected-work__inner container">
 				<h2 id="selected-work-title" className="type-eyebrow">
-					Selected work
+					Selected Works
 				</h2>
 
 				<ol className="work-list">

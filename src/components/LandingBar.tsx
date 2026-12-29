@@ -79,7 +79,7 @@ export default function LandingBar() {
 				</span>
 			</p>
 			<ArrowLink href="#work" direction="down">
-				my works
+				selected works
 			</ArrowLink>
 		</div>
 	);

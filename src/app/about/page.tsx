@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { aboutPage } from "@/content/site";
 import FadeImage from "@/components/FadeImage";
+import Quote from "@/components/case-study/Quote";
 import MediaFrame from "@/components/media/MediaFrame";
 
 export const metadata: Metadata = {
@@ -22,9 +23,14 @@ export default function AboutPage() {
               {paragraph}
             </p>
           ))}
-          <div>-</div>
-          <h2 className="type-subtitle">Currently working at Accenture, where I help improve enterprise digital products used across Singapore's public sector. With a background in Information Systems, frontend engineering and UX design, I'm particularly interested in how technology can make complex experiences simpler and more accessible.</h2>
-          
+          <Quote className="about__quote">
+            <em>
+              Currently working at Accenture, where I help improve enterprise digital products
+              used across Singapore's public sector. With a background in Information Systems,
+              frontend engineering and UX design, I'm particularly interested in how technology
+              can make complex experiences simpler and more accessible.
+            </em>
+          </Quote>
         </div>
 
         <MediaFrame className="about__portrait" fit="cover">
