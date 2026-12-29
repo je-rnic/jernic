@@ -1,0 +1,343 @@
+<Statement label="The Challenge">
+
+How might we make food donations for the public <strong className="type-display">more accessible</strong> and <strong className="type-display">transparent</strong>?
+
+</Statement>
+
+<Section divider={false}>
+  <TextBlock>
+    <p className="type-label text-muted">01. Overview</p>
+    <h2 className="type-title text-block__heading">A mobile app that connects surplus food with charities.</h2>
+
+    Food for Good was a mobile application concept that explored how a digital experience could make food donation more convenient while addressing two barriers identified:
+    <ol>
+    <li>Difficulty of finding suitable donation channels </li>
+    <li>Lack of transparency between donors and charitable organisations.</li>
+    
+    </ol> 
+    
+    <p><strong>My role:</strong> As the UX Lead. I personally led the visual design system, wireframes and high-fidelity mockups. Research and usability testing were collaborative efforts with the wider team. The final deliverable was an interactive, high-fidelity Figma prototype.</p>
+
+  </TextBlock>
+  <Column desktopSpaceBefore="none" spaceBefore="7" column={2}>
+    <Figure
+      src="/images/work/food-for-good/KeyScreens.png"
+      alt="Food for Good mobile application screens showing organisation discovery, profiles and donation submission"
+      caption="Key screens from the high-fidelity prototype"
+      aspect="16/9"
+    />
+  </Column>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">02. The problem</p>
+    <h2 className="type-title text-block__heading">The gap within food donation processes</h2>
+
+    We started with analysing existing donation initiatives, news coverage and government research.
+
+    <div class="metric space-before-7 desktop-space-before-7">
+    <p class="type-eyebrow">| primary sources</p>
+    <ol className="bullet-list" class="type-serif">
+      
+      <li><a className="nav-link" href="https://www.foodfromtheheart.sg/bread-run/" target="_blank" rel="noreferrer">Food from the Heart — Bread Run</a></li>
+      <li><a className="nav-link" href="https://www.channelnewsasia.com/singapore/charities-fewer-donations-healthier-food-3011236" target="_blank" rel="noreferrer">Channel NewsAsia — Charities and food donations</a></li>
+      <li><a className="nav-link" href="https://www.todayonline.com/singapore/non-profit-groups-step-efforts-bring-restaurant-excess-needy" target="_blank" rel="noreferrer">TODAY — Non-profit groups and restaurant surplus food</a></li>
+    </ol>
+    </div>
+  </TextBlock>
+
+  <TextBlock>
+    <Cards layout="stack">
+      <Card title="Lack of convenience" number="01" icon={
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="8" />
+          <path d="M12 7v5l3 2" />
+        </svg>
+      }>
+        <p>Donors may need to research which organisations accept their food, what those organisations need and how to arrange a donation.</p>
+      </Card>
+
+      <Card title="Lack of transparency" number="02" icon={
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="5" y="3.5" width="14" height="17" rx="2" />
+          <path d="M8 8h1.5M11.5 8H16M8 12h1.5M11.5 12H16M8 16l1.5 1.5L12 15M13.5 16H16" />
+        </svg>
+      }>
+        <p>Donors may not know if an organisation is reputable, what food it accepts or how donations are handled.</p>
+      </Card>
+    </Cards>
+  </TextBlock>
+    
+  
+
+
+
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">03. Understanding our users</p>
+    <h2 className="type-title text-block__heading">Two donors, two different barriers.</h2>
+
+    We created two personas: a business with large amounts of surplus food, and an individual who wanted to donate but didn’t know where to start.
+  </TextBlock>
+
+  <Stack desktopSpaceBefore="none" gap="7" spaceBefore="7" column={2}>
+    <Figure
+      src="/images/work/food-for-good/assets/Persona-Davis.png"
+      alt="Davis Goh stakeholder persona, a bakery owner with more than 10 kilograms of unsold products"
+      caption="Davis Goh, a bakery owner concerned about safe handling, trust and the time needed to coordinate donations."
+      aspect="4/3"
+    />
+    <Figure
+      src="/images/work/food-for-good/assets/Persona-John.png"
+      alt="John Ng stakeholder persona, an individual donor with less than 2 kilograms of surplus household food"
+      caption="John Ng, an individual donor who needed clearer information on where to donate."
+      aspect="4/3"
+    />
+  </Stack>
+
+  <TextBlock spaceBefore="7">
+    Business donors needed to trust how their food would be handled. Individual donors needed an easier way to find organisations that would accept it.
+  </TextBlock>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">04. Shaping the experience</p>
+    <h2 className="type-title text-block__heading">From discovery to handover.</h2>
+
+    A simple donation form wasn’t enough. Donors also needed to find the right organisation, understand its requirements and follow up after sending a request. We designed the flow around three stages.
+  </TextBlock>
+
+  <Cards desktopSpaceBefore="none" column="full" spaceBefore="7">
+    <Card title="Find an organisation" number="01">
+      <p>Browse and filter charities by location and accepted food types.</p>
+    </Card>
+    <Card title="Understand its requirements" number="02">
+      <p>Check donation guidelines, background, past activities and reviews.</p>
+    </Card>
+    <Card title="Submit and coordinate" number="03">
+      <p>Add food details, expiry dates and photos, then track the request and arrange collection by message.</p>
+    </Card>
+  </Cards>
+
+  <Stack desktopSpaceBefore="none" gap="7" spaceBefore="7" column={1}>
+    <Figure
+      src="/images/work/food-for-good/assets/UserFlow.png"
+      alt="Food for Good user flow from organisation discovery to donation coordination"
+      caption="User flow from finding an organisation to arranging collection."
+      aspect="16/9"
+    />
+  </Stack>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">05. Design decisions</p>
+    <h2 className="type-title text-block__heading">Making donation clearer.</h2>
+    <p>Each feature addresses a barrier around finding, trusting or coordinating with an organisation.</p>
+  </TextBlock>
+
+  <Stack desktopSpaceBefore="none" gap="fluid" spaceBefore="fluid" width="wide" column="full">
+    <Columns ratio="1:2" gap="6" align="center" minStart>
+      <TextBlock measure="compact">
+        <p className="type-label text-muted">Feature 01</p>
+        <h3 className="type-title text-block__heading">Filter by location and food type.</h3>
+        <p>Donors can narrow the list to nearby organisations that accept their food, so they spend less time researching.</p>
+      </TextBlock>
+      <Figure
+        src="/images/work/food-for-good/assets/OrganisationDiscovery.png"
+        alt="Food for Good organisation discovery and filtering screens"
+        caption="Organisation discovery and food-type filters."
+        aspect="16/9"
+      />
+    </Columns>
+
+    <Columns ratio="2:1" gap="6" align="center" reverse minEnd>
+      <TextBlock measure="compact">
+        <p className="type-label text-muted">Feature 02</p>
+        <h3 className="type-title text-block__heading">Show more before donors commit.</h3>
+        <p>Each profile has donation guidelines, background, past activities, ratings and reviews, split into tabs for easy scanning. Ratings, reviews and badges help donors judge an organisation’s credibility.</p>
+      </TextBlock>
+      <Figure
+        src="/images/work/food-for-good/assets/OrganisationProfile.png"
+        alt="Food for Good charitable organisation profile showing guidelines, about information and reviews"
+        caption="Organisation profile with guidelines, about information and reviews."
+        aspect="16/9"
+      />
+    </Columns>
+
+    <Columns ratio="1:2" gap="6" align="center" minStart>
+      <TextBlock measure="compact">
+        <p className="type-label text-muted">Feature 03</p>
+        <h3 className="type-title text-block__heading">Show the condition of the food.</h3>
+        <p>The form captures food details, expiry dates and photos. This helps organisations decide whether the food is suitable.</p>
+      </TextBlock>
+      <Figure
+        src="/images/work/food-for-good/assets/DonationForm.png"
+        alt="Food for Good donation form with food details, expiry date and photo upload"
+        caption="Donation form with food details and photo upload."
+        aspect="16/9"
+      />
+    </Columns>
+
+    <Columns ratio="2:1" gap="6" align="center" reverse minEnd>
+      <TextBlock measure="compact">
+        <p className="type-label text-muted">Feature 04</p>
+        <h3 className="type-title text-block__heading">Follow up after submitting.</h3>
+        <p>Donors can send a request to multiple organisations, check its status and message the one that accepts to arrange collection.</p>
+      </TextBlock>
+      <Figure
+        src="/images/work/food-for-good/assets/DonationStatus-Chat.png"
+        alt="Food for Good donation status and messaging screens"
+        caption="Donation status and messaging."
+        aspect="16/9"
+      />
+    </Columns>
+  </Stack>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">06. My contribution</p>
+    <h2 className="type-title text-block__heading">Building the visual foundation.</h2>
+
+    As UX Lead, I worked with the team on the overall experience and helped shape the research and testing approach.
+
+    My main individual contribution was the visual design system, wireframes and high-fidelity mockups. In Figma, I documented typography, colours, reusable components and how to organise styles and icons, giving the team a shared reference.
+
+    Research, problem framing and usability testing were team efforts.
+  </TextBlock>
+
+  <Stack desktopSpaceBefore="none" gap="7" spaceBefore="7" column={2}>
+    <Figure
+      src="/images/work/food-for-good/assets/DesignSystem-Typography.png"
+      alt="Food for Good typography styles documented in Figma"
+      caption="Typography styles."
+      aspect="16/9"
+    />
+    <Figure
+      src="/images/work/food-for-good/assets/DesignSystem-Colour.png"
+      alt="Food for Good colour palette documented in Figma"
+      caption="Colour palette and interface tokens."
+      aspect="16/9"
+    />
+  </Stack>
+
+  <Stack desktopSpaceBefore="none" gap="7" spaceBefore="7" column={1}>
+    <Figure
+      src="/images/work/food-for-good/assets/Figma-ComponentGuidelines.png"
+      alt="Figma documentation showing reusable components and instructions for updating them"
+      caption="Component organisation and usage guidance in Figma."
+      aspect="16/9"
+    />
+  </Stack>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">07. Iteration</p>
+    <h2 className="type-title text-block__heading">Small changes to reduce friction.</h2>
+
+    After the first iteration, we revisited three screens to remove unnecessary choices, improve consistency and reduce repeated input.
+  </TextBlock>
+
+  <Stack desktopSpaceBefore="none" gap="7" spaceBefore="7" column={1}>
+    <Figure
+      src="/images/work/food-for-good/assets/Iteration-Login.png"
+      alt="Food for Good login page before and after iteration"
+      caption="Login: a more consistent layout with only the essential account functions."
+      aspect="16/9"
+    />
+    <Figure
+      src="/images/work/food-for-good/assets/Iteration-Filter.png"
+      alt="Food for Good filter page before and after iteration"
+      caption="Filtering: fewer options and a more consistent layout."
+      aspect="16/9"
+    />
+    <Figure
+      src="/images/work/food-for-good/assets/Iteration-Donation.png"
+      alt="Food for Good donation page before and after iteration"
+      caption="Donation form: removed the quantity field and explored prefilling details from donation history."
+      aspect="16/9"
+    />
+  </Stack>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">08. Usability evaluation</p>
+    <h2 className="type-title text-block__heading">Where should the Donate button go?</h2>
+
+    We wanted to know if the button’s position affected how easily people could donate. We expected a bottom-right button to work better, partly for one-handed use, and compared it with one near the organisation profile header.
+  </TextBlock>
+
+  <Stack desktopSpaceBefore="none" gap="7" spaceBefore="7" column={2}>
+    <Figure
+      src="/images/work/food-for-good/assets/DonateButton-VersionA.png"
+      alt="Version A showing the Donate button near the organisation profile header"
+      caption="Version A: button near the profile header."
+      aspect="3/4"
+    />
+    <Figure
+      src="/images/work/food-for-good/assets/DonateButton-VersionB.png"
+      alt="Version B showing the Donate button positioned lower on the screen"
+      caption="Version B: button lower on the screen."
+      aspect="3/4"
+    />
+  </Stack>
+
+  <TextBlock spaceBefore="7">
+    All 30 participants tried both versions (within-subjects). Half started with Version A and half with Version B to reduce order and learning effects.
+
+    We compared task completion time, pages visited, ease ratings and whether participants needed help.
+  </TextBlock>
+
+  <Cards desktopSpaceBefore="none" column="full" spaceBefore="7">
+    <Card title="52.85s vs 67.25s" number="01">
+      <p>Mean task completion time, Version A vs Version B.</p>
+    </Card>
+    <Card title="14.15 vs 16.35" number="02">
+      <p>Mean number of pages visited, Version A vs Version B.</p>
+    </Card>
+    <Card title="3 vs 8 participants" number="03">
+      <p>Participants who needed help, Version A vs Version B.</p>
+    </Card>
+  </Cards>
+
+  <TextBlock spaceBefore="7">
+    Version A performed better on all three measures. It was 14.4 seconds faster on average, with 2.2 fewer pages visited.
+  </TextBlock>
+
+  <Quote>
+    The version we expected to win didn’t.
+  </Quote>
+
+  <TextBlock>
+    <p className="type-label text-muted">A note on the results</p>
+    Ease ratings (2.25 for Version A, 3.10 for Version B) are left out of the comparison because the project material doesn’t say which end of the scale is easier. It also doesn’t establish statistical significance.
+  </TextBlock>
+</Section>
+
+<Section>
+  <TextBlock>
+    <p className="type-label text-muted">09. Outcome &amp; reflection</p>
+    <h2 className="type-title text-block__heading">A tested prototype, not a live service.</h2>
+
+    We delivered an interactive, high-fidelity Figma prototype covering discovery, donation requirements, food submission and collection. The project received an A.
+
+    The app was never built or deployed, so we didn’t measure any real reduction in food waste.
+  </TextBlock>
+
+  <TextBlock spaceBefore="8" desktopSpaceBefore="8">
+    <h2 className="type-title text-block__heading">What I took away.</h2>
+
+    As UX Lead, I brought research, interaction design and visual design together. I learned that a consistent visual system is only part of a usable product. Information architecture, button placement and clear requirements also affect whether someone can finish a task confidently.
+
+    The button test showed me why it’s worth testing a design choice instead of relying on convention.
+
+    Next time, I would validate the concept with real food donors and charities instead of relying mainly on peers. I would also test the handover in a real setting, to find practical constraints a prototype can’t show.
+  </TextBlock>
+</Section>

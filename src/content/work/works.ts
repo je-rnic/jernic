@@ -121,6 +121,22 @@ export const works: readonly Work[] = [
 		overview: { src: "/images/work/barbequeue-google-ux-certificate/assets/Hero.png", alt: "BarbeQueue application concept" },
 		cover: { src: "/images/work/barbequeue-google-ux-certificate/assets/Hero.png", alt: "BarbeQueue application concept" },
 	},
+	{
+		slug: "food-for-good",
+		title: "Food for Good",
+		summary:
+			"A High Fidelity Figma Mockup aimed at improving the food donation user experience to be more accessible and transparent.",
+		roles: ["UX Design Lead"],
+		categoryLabel: "High Fidelity Mobile Prototype",
+		accent: {
+			light: "#3e7135",
+			dark: "#ADDC81",
+		},
+		start: "2023-08",
+		end: "2023-11",
+		overview: { src: "/images/work/food-for-good/Hero2.png", alt: "Food For Good Hero Image" },
+		cover: { src: "/images/work/food-for-good/Hero.png", alt: "Food For Good Hero Image" },
+	},
 ];
 
 /** Slugs shown in "Selected work" on the home page, in this order. */
@@ -128,4 +144,5 @@ export const featuredSlugs: readonly string[] = [
 	"project-c-accenture",
 	"checkmate",
 	"barbequeue-google-ux-certificate",
+	"food-for-good",
 ];
